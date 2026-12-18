@@ -3,11 +3,10 @@
 A lightweight Kerbal Space Program mod that improves landing leg stability on slopes, during time warp, and when loading vessels from KSC or entering physics range.
 
 ## Features
-- **Load & Time Warp Stabilization** Temporarily locks landed vessels with a single `FixedJoint` on `rootPart` and softens landing leg springs for a few seconds after exiting time warp, loading from the Tracking Station, or entering physics range—helping prevent ships from bouncing or flipping.
+- **Load & Time Warp Stabilization** Temporarily locks landed vessels with a `FixedJoint` on `rootPart` and softens landing leg springs for a few seconds after exiting time warp, loading from the Tracking Station, or entering physics range-helping prevent ships from bouncing or flipping.
 - **Anchor Mode (Grip):** Increases landing leg friction safely (`1.0x–3.5x`) when grounded and nearly stationary.
 - **Instant Throttle Release:** Applying throttle immediately releases the stabilization lock.
-- **Localized UI:** Includes English (`en-us`) and Russian (`ru`) localization.
-- **ReStock & ReStock+ Compatible:** Works automatically with stock, ReStock, and ReStock+ landing legs via ModuleManager.
+- **ReStock & ReStock+ Compatible:**
 
 ## Dependencies
 - **ModuleManager** (required)
@@ -18,4 +17,4 @@ A lightweight Kerbal Space Program mod that improves landing leg stability on sl
 3. Make sure `ModuleManager` is installed in `GameData`.
 
 ## License
-MIT License — see `LICENSE` for details.
+MIT License - see `LICENSE` for details.
