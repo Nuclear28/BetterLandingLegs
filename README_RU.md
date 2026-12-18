@@ -2,6 +2,8 @@
   <a href="README.md">English</a> | <b>Русский</b>
 </p>
 
+![Better Landing Legs](banner.png)
+
 # Better Landing Legs™
 
 Лёгкий мод для Kerbal Space Program, который улучшает устойчивость посадочных опор на склонах, во время ускорения времени, а также при загрузке аппаратов из KSC или входе в радиус физики.
