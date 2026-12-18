@@ -1,3 +1,7 @@
+<p align="center">
+  <b>English</b> | <a href="README_RU.md">Русский</a>
+</p>
+
 # Better Landing Legs™
 
 A lightweight Kerbal Space Program mod that improves landing leg stability on slopes, during time warp, and when loading vessels from KSC or entering physics range.
